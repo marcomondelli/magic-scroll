@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.local
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Log e temporanei
+*.log
+*.tmp
+.cache/
+
+# Eventuali dipendenze future
+node_modules/
